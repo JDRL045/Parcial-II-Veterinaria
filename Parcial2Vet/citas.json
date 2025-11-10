@@ -1,0 +1,20 @@
+[
+  {
+    "id": "11ad4e22-fea9-4fd6-9594-e1fd6e8ead9a",
+    "fecha": "2025-10-04",
+    "hora": "14:30",
+    "mascotaId": "dfd2c5fa-8788-4a8e-abc1-f6e384574e15",
+    "medicoId": "5811e457-d3af-4c15-b0ea-602bd049252f",
+    "motivo": "Indigestion",
+    "estado": "AGENDADA"
+  },
+  {
+    "id": "ae7d4bb6-5fb6-4921-9733-1701b38864d0",
+    "fecha": "2025-10-04",
+    "hora": "20:20",
+    "mascotaId": "5093c71f-c679-4823-9630-419e47bd70ea",
+    "medicoId": "5811e457-d3af-4c15-b0ea-602bd049252f",
+    "motivo": "Reflujo",
+    "estado": "AGENDADA"
+  }
+]
